@@ -1,105 +1,59 @@
 <div align="center">
 
+<img src="https://media.giphy.com/media/QTfX9Ejfra3ZmNxh6B/giphy.gif" width="250"/>
+
 # 👋 Assalomu alaykum!
 
-<h1>Men <span style="color:#00BFFF;">Oyatillo Muydinov</span></h1>
+## Men Oyatillo Muydinov
 
-### 🤖 Robotics Developer | 💻 Programmer | ⚡ Arduino & ESP32 Expert | 🏆 RoboSumo & RoboFootball
-
-<br>
-
-<a href="https://t.me/tillowa001">
-<img src="https://img.shields.io/badge/💬%20Telegram-@tillowa001-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
-</a>
-
-<a href="https://instagram.com/tillowa001">
-<img src="https://img.shields.io/badge/📸%20Instagram-@tillowa001-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
-<a href="tel:+998950590019">
-<img src="https://img.shields.io/badge/📱%20Phone-%2B998%2095%20059%200019-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
-</a>
-
-</div>
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3000&center=true&vCenter=true&width=700&lines=🤖+Robotics+Developer;⚡+Arduino+%26+ESP32;🏆+RoboSumo+Builder;🚀+Welcome+to+my+GitHub!" />
 
 ---
 
-# 📞 Contact Me
+<img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="220" align="right"/>
 
-### 📱 Phone
-☎️ **+998 95 059 0019**
+### 🤖 About Me
 
-### 💬 Telegram
-🔗 **https://t.me/tillowa001**
-
-### 📷 Instagram
-🔗 **https://instagram.com/tillowa001**
-
----
-
-# 👨‍💻 About Me
-
-🤖 Robotics Developer
-
-⚡ Arduino & ESP32 Developer
-
-🏆 RoboSumo & RoboFootball Builder
-
-💻 HTML, CSS, C++
-
-🚀 Always Learning New Technologies
+- 🤖 Robotics Developer
+- ⚡ Arduino & ESP32
+- 💻 HTML • CSS • C++
+- 🏆 RoboSumo & RoboFootball
+- 🚀 Always Learning
 
 ---
 
-# 🛠 Tech Stack
+## 📞 Contact Me
 
-<p>
+📱 **Phone:** +998 95 059 0019
 
-<img src="https://skillicons.dev/icons?i=cpp"/>
+💬 Telegram: https://t.me/tillowa001
 
-<img src="https://skillicons.dev/icons?i=arduino"/>
-
-<img src="https://skillicons.dev/icons?i=html"/>
-
-<img src="https://skillicons.dev/icons?i=css"/>
-
-<img src="https://skillicons.dev/icons?i=github"/>
-
-<img src="https://skillicons.dev/icons?i=vscode"/>
-
-</p>
+📷 Instagram: https://instagram.com/tillowa001
 
 ---
 
-# 📊 GitHub Stats
+## 🛠 Tech Stack
 
 <p align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=tokyonight"/>
-
+<img src="https://skillicons.dev/icons?i=cpp,arduino,html,css,github,vscode"/>
 </p>
 
 ---
 
-# 🔥 Visitor Counter
-
-<img src="https://komarev.com/ghpvc/?username=USERNAME&label=Profile%20Views&color=blue&style=for-the-badge"/>
+<img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="500"/>
 
 ---
 
-<h2 align="center">
+## 📊 GitHub Stats
 
-💙 Thanks for visiting my GitHub Profile! 🚀
+<img src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight"/>
 
-</h2>
-```
-tillowa001
-```
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=tokyonight"/>
 
-ga almashtiring.
+---
 
-Shunda GitHub statistikasi, tillar va profile views avtomatik ishlaydi.
+<img src="https://media.giphy.com/media/coxQHKASG60HrHtvkt/giphy.gif" width="350"/>
 
-Bu GitHub'dagi eng zamonaviy README uslublaridan biri hisoblanadi.
+### ⭐ Thanks for visiting my GitHub Profile ⭐
+
+</div>
